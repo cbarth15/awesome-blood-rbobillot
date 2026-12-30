@@ -398,6 +398,7 @@ The status shows the latest result:
 | **[bloodsweeper](https://github.com/luiscleto/bloodsweeper)** | [@luiscleto](https://github.com/luiscleto) | 💻 Minesweeper with a no-guess assist, playable in the browser. | ✅ |
 | **[bloody](https://github.com/devteapot/bloody)** | [@devteapot](https://github.com/devteapot) | 💻 Game engine for 2D, 3D, servers and the web, built on an entity component system. | ➖ |
 | **[boom](https://github.com/pank-su/boom)** | [@pank-su](https://github.com/pank-su) | 💻 Alpha port of DOOM that runs the Freedoom campaigns, natively and in the browser. | ✅ |
+| **[cbarth15/platelet](https://github.com/cbarth15/platelet)** | [@cbarth15](https://github.com/cbarth15) | 💻 Small PlayStation 1 emulator for x86-64 Linux with a recompiler, built for speed over game compatibility. | ➖ |
 | **[corpuscle](https://github.com/DECRUX9812/corpuscle)** | [@DECRUX9812](https://github.com/DECRUX9812) | 💻 3D action game in a capillary, and the blood drop toy that it comes from. | ✅ |
 | **[gdblood](https://github.com/Den1zzDev/gdblood)** | [@Den1zzDev](https://github.com/Den1zzDev) | 📦 Proof-of-concept GDExtension bindings that connect Blood to Godot 4.8. | ✅ |
 | **[hell-house](https://github.com/nearbycoder/hell-house)** | [@nearbycoder](https://github.com/nearbycoder) | 💻 First-person horror game for the browser, with flashing lights and loud noises. | ✅ |

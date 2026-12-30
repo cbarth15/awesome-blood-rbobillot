@@ -1093,6 +1093,12 @@ pub fn topics() -> Vec<Topic> {
             emoji: "🎮"
             projects: [
                 Project {
+                    name: "cbarth15/platelet"
+                    url: "https://github.com/cbarth15/platelet"
+                    kind: .Program
+                    about: "Small PlayStation 1 emulator for x86-64 Linux with a recompiler, built for speed over game compatibility."
+                },
+                Project {
                     name: "bloodquake"
                     url: "https://github.com/ilyasakin/bloodquake"
                     kind: .Program
